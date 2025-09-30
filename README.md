@@ -37,9 +37,9 @@ Atualmente curso **Redes pela Cisco Networking Academy** e participo de desafios
 
 ### 📬 Contato
 
-* GitHub: [github.com/SeuUsuario](https://github.com/SeuUsuario)
-* LinkedIn: [linkedin.com/in/SeuUsuario](https://linkedin.com/in/SeuUsuario)
-* E-mail: [seuemail@email.com](mailto:seuemail@email.com)
+* GitHub: https://github.com/LuhDevloper/LuhDevloper
+* LinkedIn: https://www.linkedin.com/in/luizgabryel/
+* E-mail: coder.luh@gmail.com
 
 ---
 
